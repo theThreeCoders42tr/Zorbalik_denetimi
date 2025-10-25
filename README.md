@@ -1,2 +1,1 @@
-# Zorbalik_denetimi
-Zorbalık denetim uygulaması
+1.0.0
